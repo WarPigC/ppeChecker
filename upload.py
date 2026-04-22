@@ -29,6 +29,7 @@ def main():
     files_to_upload = [
         "app.py",
         "requirements.txt",
+        "README.md",
         EXPORT_NAME
     ]
     
