@@ -1,15 +1,3 @@
----
-title: PPE Safety Checker
-emoji: 🛡️
-colorFrom: yellow
-colorTo: gray
-sdk: gradio
-sdk_version: 6.13.0
-app_file: app.py
-pinned: false
-short_description: Real-time PPE detection using YOLO11.
----
-
 # PPE Safety Checker 🛡️
 
 A professional-grade, real-time object detection application designed to ensure workplace safety by verifying the use of Personal Protective Equipment (PPE). This app utilizes the latest **YOLO11** architecture, optimized for CPU performance via **ONNX**, and deployed as an interactive **Gradio** web interface.
